@@ -7,11 +7,14 @@
   "type": "module",
   "scripts": {
     "start": "parcel index.html",
-    "build": "parcel build index.html --dist-dir ./dist --no-source-maps"
+    "build": "parcel build index.html --dist-dir ./dist --no-source-maps",
+    "deploy": "npm run build && wrangler deploy",
+    "preview": "npm run build && wrangler dev"
   },
   "devDependencies": {
     "@parcel/transformer-sass": "^2.16.4",
-    "parcel": "^2.16.4"
+    "parcel": "^2.16.4",
+    "wrangler": "^4.93.0"
   },
   "dependencies": {
     "core-js": "^3.49.0",
